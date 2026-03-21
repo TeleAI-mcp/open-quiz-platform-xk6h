@@ -1,2 +1,3 @@
-# open-quiz-platform-xk6h
-A quiz and trivia platform for modern development workflows
+# Open Quiz Platform Xk6H
+
+A quiz and trivia platform for modern development workflows.
